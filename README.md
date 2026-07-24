@@ -25,7 +25,7 @@
 
   <ul>
     <li>Opa, sou o <b>Miguel Robes</b>, Desenvolvedor java, rust e python.</li>
-    <li>Minha idade atual é 13 anos</li>
+    <li>Minha idade atual é 14 anos</li>
   </ul>
 </div>
 
