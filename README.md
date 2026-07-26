@@ -5,7 +5,7 @@
     Migueloebes 
     <a href="https://www.youtube.com/@M1gueloebes">
       <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" vertical-align="middle">
-        <img src="https://img.shields.io/badge/Status-Doortable_Em_Desenvolvimento-orange?style=for-the-badge&logo=probot&logoColor=white" alt="Status: Em Desenvolvimento" vertical-align="bigger">"
+        <img src="https://img.shields.io/badge/Status-Doortable_Em_Alpha-orange?style=for-the-badge&logo=probot&logoColor=white" alt="Status: Em Desenvolvimento" vertical-align="bigger">"
       </a>
        <a href="https://github.com/migueloebes">
         <img 
