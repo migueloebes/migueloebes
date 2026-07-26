@@ -54,8 +54,9 @@ Setembro 2025 — Outubro 2025</li>
 
   <li>Portable: Um sistema operacional baseado em Linux, base arch</li>
 
+Setembro de 2025 - janeiro de 2026
+
+
+  <li>Doortable: Uma remaster com customizações pesadas em cima do Debian</li>
+
 Março de 2026  — não sei quando
-
-
-<li>Doortable: Uma remaster com customizações pesadas em cima do Debian</li>
-   
