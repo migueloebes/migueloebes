@@ -32,13 +32,13 @@
 <br clear="left"/>
 <hr>
 
-<li>Backend: java e python</li>
+<li>Backend: java, python e rust intermediário</li>
 
 
-  <li>Front-end: Java,HTML/css</li>
+  <li>Front-end: Java, pythonQt e rust</li>
 
 
-  <li>BANI: Em equipe, social, vendas e liderança</li>
+  <li>BANI: Em equipe, social e liderança</li>
 
 
   <li>Participação: Participei de um projeto de programa de produtivamente
@@ -52,7 +52,7 @@
 Setembro 2025 — Outubro 2025</li>
 
 
-  <li>Portable: Um sistema operacional baseado em free-bsd</li>
+  <li>Portable: Um sistema operacional baseado em free-bsd para desktops e compatibilidade</li>
 
 Setembro de 2025 - janeiro de 2026
 
